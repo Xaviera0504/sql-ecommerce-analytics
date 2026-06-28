@@ -1,6 +1,5 @@
 SQL analytics project using real Brazilian e-commerce data from Kaggle. Demonstrates: joins, CTEs, window functions, and aggregations.
 
-cat > README.md << 'EOF'
 # Olist E-Commerce SQL Analytics Project
 
 ## Overview
